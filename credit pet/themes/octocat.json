@@ -1,0 +1,15 @@
+{
+  "name": "Octocat",
+  "shape": "octocat",
+  "palette": {
+    "body": "#f0f6fc",
+    "white": "#ffffff",
+    "dark": "#1f2328",
+    "accent": "#a371f7",
+    "light": "#ffffff",
+    "warm": "#fbbf24",
+    "pink": "#f778ba",
+    "deep": "#6e40c9"
+  },
+  "description": "GitHub-inspired white cat-octopus companion"
+}

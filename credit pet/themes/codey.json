@@ -1,0 +1,15 @@
+{
+  "name": "Codey",
+  "shape": "codey",
+  "palette": {
+    "body": "#2dd4bf",
+    "white": "#ffffff",
+    "dark": "#0f172a",
+    "accent": "#0f766e",
+    "light": "#ccfbf1",
+    "warm": "#fbbf24",
+    "pink": "#fb7185",
+    "deep": "#134e4a"
+  },
+  "description": "Teal robot with a mint screen face"
+}

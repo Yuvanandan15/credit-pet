@@ -1,0 +1,15 @@
+{
+  "name": "Stacky",
+  "shape": "stacky",
+  "palette": {
+    "body": "#38bdf8",
+    "white": "#ffffff",
+    "dark": "#0f172a",
+    "accent": "#fb923c",
+    "light": "#e0f2fe",
+    "warm": "#fde047",
+    "pink": "#f9a8d4",
+    "deep": "#0369a1"
+  },
+  "description": "Colorful stacked-block buddy"
+}

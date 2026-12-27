@@ -1,0 +1,15 @@
+{
+  "name": "Null Signal",
+  "shape": "null_signal",
+  "palette": {
+    "body": "#231f35",
+    "white": "#ffffff",
+    "dark": "#09090f",
+    "accent": "#c084fc",
+    "light": "#e9d5ff",
+    "warm": "#22d3ee",
+    "pink": "#f472b6",
+    "deep": "#4c1d95"
+  },
+  "description": "Glitchy dark signal creature"
+}

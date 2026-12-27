@@ -1,0 +1,15 @@
+{
+  "name": "Fireball",
+  "shape": "fireball",
+  "palette": {
+    "body": "#fb923c",
+    "white": "#ffffff",
+    "dark": "#431407",
+    "accent": "#ef4444",
+    "light": "#fde68a",
+    "warm": "#facc15",
+    "pink": "#fda4af",
+    "deep": "#c2410c"
+  },
+  "description": "Warm little flame creature"
+}

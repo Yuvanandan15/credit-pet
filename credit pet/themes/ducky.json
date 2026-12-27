@@ -1,0 +1,15 @@
+{
+  "name": "Ducky",
+  "shape": "ducky",
+  "palette": {
+    "body": "#ffd84d",
+    "white": "#ffffff",
+    "dark": "#332611",
+    "accent": "#ff9f1c",
+    "light": "#fff3b0",
+    "warm": "#ff9f1c",
+    "pink": "#ffadc0",
+    "deep": "#c77700"
+  },
+  "description": "GitHub-inspired rubber duck"
+}

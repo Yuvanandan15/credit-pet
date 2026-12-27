@@ -1,0 +1,15 @@
+{
+  "name": "Rocky",
+  "shape": "rocky",
+  "palette": {
+    "body": "#94a3b8",
+    "white": "#ffffff",
+    "dark": "#1e293b",
+    "accent": "#22c55e",
+    "light": "#cbd5e1",
+    "warm": "#fbbf24",
+    "pink": "#fda4af",
+    "deep": "#475569"
+  },
+  "description": "Mossy pebble pal"
+}
